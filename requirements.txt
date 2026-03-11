@@ -1,0 +1,6 @@
+Fastapi
+peewee
+uvicorn
+pymysql
+dotenv
+pydantic
